@@ -258,12 +258,12 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/GFW-knocker/MahsaNG)
 
-#### 🟢 Stable – [<code><small>v18-(1405-7-10)</small></code>](https://github.com/GFW-knocker/MahsaNG/releases/tag/v18-(1405-7-10))
+#### 🟢 Stable – [<code><small>v19-(1405-9-7)</small></code>](https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7))
 
 | File | Size | Download |
 |------|------|----------|
-| `MahsaNG_18_arm64-v8a.apk` | 61.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/MahsaNG/stable/MahsaNG_18_arm64-v8a.apk) |
-| `MahsaNG_18_x86_64.apk` | 64.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/MahsaNG/stable/MahsaNG_18_x86_64.apk) |
+| `MahsaNG_19_arm64-v8a.apk` | 63.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/MahsaNG/stable/MahsaNG_19_arm64-v8a.apk) |
+| `MahsaNG_19_x86_64.apk` | 66.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/MahsaNG/stable/MahsaNG_19_x86_64.apk) |
 
 #### 🟡 Pre-release – [<code><small>v18-(1405-7-10)</small></code>](https://github.com/GFW-knocker/MahsaNG/releases/tag/v18-(1405-7-10))
 
@@ -330,11 +330,11 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/MHSanaei/3x-ui)
 
-#### 🟢 Stable – [<code><small>v3.11.0</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/v3.11.0)
+#### 🟢 Stable – [<code><small>v3.12.0</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/v3.12.0)
 
 | File | Size | Download |
 |------|------|----------|
-| `x-ui-windows-amd64.zip` | 86.6 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip) |
+| `x-ui-windows-amd64.zip` | 91.8 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip) |
 | `x-ui-windows-amd64.zip.sha256` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip.sha256) |
 
 #### 🟡 Pre-release – [<code><small>dev-latest</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest)
