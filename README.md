@@ -236,18 +236,18 @@ sha256sum FILE_NAME
 | `v2rayNG_2.3.15_x86_64.apk` | 31.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk) |
 | `v2rayNG_2.3.15_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk.sig) |
 
-#### 🟡 Pre-release – [<code><small>2.4.3</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.3)
+#### 🟡 Pre-release – [<code><small>2.4.4</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.4)
 
 | File | Size | Download |
 |------|------|----------|
-| `v2rayNG_2.4.3-fdroid_arm64-v8a.apk` | 32.4 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3-fdroid_arm64-v8a.apk) |
-| `v2rayNG_2.4.3-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3-fdroid_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.3-fdroid_x86_64.apk` | 33.4 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3-fdroid_x86_64.apk) |
-| `v2rayNG_2.4.3-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3-fdroid_x86_64.apk.sig) |
-| `v2rayNG_2.4.3_arm64-v8a.apk` | 32.4 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3_arm64-v8a.apk) |
-| `v2rayNG_2.4.3_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.3_x86_64.apk` | 33.4 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3_x86_64.apk) |
-| `v2rayNG_2.4.3_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.3_x86_64.apk.sig) |
+| `v2rayNG_2.4.4-fdroid_arm64-v8a.apk` | 32.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4-fdroid_arm64-v8a.apk) |
+| `v2rayNG_2.4.4-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4-fdroid_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.4-fdroid_x86_64.apk` | 33.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4-fdroid_x86_64.apk) |
+| `v2rayNG_2.4.4-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4-fdroid_x86_64.apk.sig) |
+| `v2rayNG_2.4.4_arm64-v8a.apk` | 32.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4_arm64-v8a.apk) |
+| `v2rayNG_2.4.4_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.4_x86_64.apk` | 33.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4_x86_64.apk) |
+| `v2rayNG_2.4.4_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.4_x86_64.apk.sig) |
 
 
 ---
@@ -527,11 +527,11 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/throneproj/Throne)
 
-#### 🟢 Stable – [<code><small>1.4.5</small></code>](https://github.com/throneproj/Throne/releases/tag/1.4.5)
+#### 🟢 Stable – [<code><small>1.4.6</small></code>](https://github.com/throneproj/Throne/releases/tag/1.4.6)
 
 | File | Size | Download |
 |------|------|----------|
-| `Throne-1.4.5-windows64.zip` | 52.6 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/throneproj/Throne/stable/Throne-1.4.5-windows64.zip) |
+| `Throne-1.4.6-windows64.zip` | 52.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/throneproj/Throne/stable/Throne-1.4.6-windows64.zip) |
 
 #### 🟡 Pre-release – [<code><small>1.4.0-beta.6</small></code>](https://github.com/throneproj/Throne/releases/tag/1.4.0-beta.6)
 
