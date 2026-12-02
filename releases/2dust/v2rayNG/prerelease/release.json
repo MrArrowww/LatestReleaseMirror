@@ -1,7 +1,7 @@
 {
-  "tag": "2.4.3",
+  "tag": "2.4.4",
   "status": "prerelease",
-  "published_at": "2026-11-27T06:56:19Z",
+  "published_at": "2026-12-02T06:43:34Z",
   "filter_pattern": "arm64-v8a.apk|_x86_64.apk",
-  "updated_at": "2026-11-27T07:45:30Z"
+  "updated_at": "2026-12-02T10:35:51Z"
 }
