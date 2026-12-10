@@ -416,7 +416,7 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/lilendian0x00/xray-knife)
 
-#### 🟢 Stable – [<code><small>v11.5.1</small></code>](https://github.com/lilendian0x00/xray-knife/releases/tag/v11.5.1)
+#### 🟢 Stable – [<code><small>v11.6.0</small></code>](https://github.com/lilendian0x00/xray-knife/releases/tag/v11.6.0)
 
 | File | Size | Download |
 |------|------|----------|
