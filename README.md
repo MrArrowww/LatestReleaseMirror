@@ -189,30 +189,24 @@ sha256sum FILE_NAME
 | `v2rayN-windows-64.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/stable/v2rayN-windows-64.zip.001) |
 | `v2rayN-windows-64.zip (part 2 of 2)` | 70.9 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/stable/v2rayN-windows-64.zip.002) |
 
-#### 🟡 Pre-release – [<code><small>8.0.4</small></code>](https://github.com/2dust/v2rayN/releases/tag/8.0.4)
+#### 🟡 Pre-release – [<code><small>8.0.5</small></code>](https://github.com/2dust/v2rayN/releases/tag/8.0.5)
 
 | File | Size | Download |
 |------|------|----------|
-| `v2rayN-windows-64.exe.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.exe.sig) |
 | `v2rayN-windows-64.zip.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.zip.sig) |
 | `v2rayN-windows-64-WebAPI.zip.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI.zip.sig) |
-| `v2rayN-windows-64-WebAPI-update.zip` | 54.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI-update.zip) |
+| `v2rayN-windows-64-WebAPI-update.zip` | 55.5 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI-update.zip) |
 | `v2rayN-windows-64-WebAPI-update.zip.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI-update.zip.sig) |
 | `v2rayN-windows-64-WebAPI.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI.zip.001) |
-| `v2rayN-windows-64-WebAPI.zip (part 2 of 2)` | 44.3 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI.zip.002) |
-| `v2rayN-windows-64-desktop.exe.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.exe.sig) |
+| `v2rayN-windows-64-WebAPI.zip (part 2 of 2)` | 68.8 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-WebAPI.zip.002) |
 | `v2rayN-windows-64-desktop.zip.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.zip.sig) |
 | `v2rayN-windows-64-desktop-aot.zip.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop-aot.zip.sig) |
 | `v2rayN-windows-64-desktop-aot.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop-aot.zip.001) |
-| `v2rayN-windows-64-desktop-aot.zip (part 2 of 2)` | 23.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop-aot.zip.002) |
-| `v2rayN-windows-64-desktop.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.exe.001) |
-| `v2rayN-windows-64-desktop.exe (part 2 of 2)` | 33.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.exe.002) |
+| `v2rayN-windows-64-desktop-aot.zip (part 2 of 2)` | 24.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop-aot.zip.002) |
 | `v2rayN-windows-64-desktop.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.zip.001) |
-| `v2rayN-windows-64-desktop.zip (part 2 of 2)` | 50.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.zip.002) |
-| `v2rayN-windows-64.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.exe.001) |
-| `v2rayN-windows-64.exe (part 2 of 2)` | 32.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.exe.002) |
+| `v2rayN-windows-64-desktop.zip (part 2 of 2)` | 51.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64-desktop.zip.002) |
 | `v2rayN-windows-64.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.zip.001) |
-| `v2rayN-windows-64.zip (part 2 of 2)` | 72.1 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.zip.002) |
+| `v2rayN-windows-64.zip (part 2 of 2)` | 72.9 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayN/prerelease/v2rayN-windows-64.zip.002) |
 
 
 ---
@@ -236,18 +230,18 @@ sha256sum FILE_NAME
 | `v2rayNG_2.3.15_x86_64.apk` | 31.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk) |
 | `v2rayNG_2.3.15_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk.sig) |
 
-#### 🟡 Pre-release – [<code><small>2.4.5</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.5)
+#### 🟡 Pre-release – [<code><small>2.4.6</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.6)
 
 | File | Size | Download |
 |------|------|----------|
-| `v2rayNG_2.4.5-fdroid_arm64-v8a.apk` | 32.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5-fdroid_arm64-v8a.apk) |
-| `v2rayNG_2.4.5-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5-fdroid_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.5-fdroid_x86_64.apk` | 33.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5-fdroid_x86_64.apk) |
-| `v2rayNG_2.4.5-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5-fdroid_x86_64.apk.sig) |
-| `v2rayNG_2.4.5_arm64-v8a.apk` | 32.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5_arm64-v8a.apk) |
-| `v2rayNG_2.4.5_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.5_x86_64.apk` | 33.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5_x86_64.apk) |
-| `v2rayNG_2.4.5_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.5_x86_64.apk.sig) |
+| `v2rayNG_2.4.6-fdroid_arm64-v8a.apk` | 33.1 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6-fdroid_arm64-v8a.apk) |
+| `v2rayNG_2.4.6-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6-fdroid_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.6-fdroid_x86_64.apk` | 34.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6-fdroid_x86_64.apk) |
+| `v2rayNG_2.4.6-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6-fdroid_x86_64.apk.sig) |
+| `v2rayNG_2.4.6_arm64-v8a.apk` | 33.1 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6_arm64-v8a.apk) |
+| `v2rayNG_2.4.6_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.6_x86_64.apk` | 34.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6_x86_64.apk) |
+| `v2rayNG_2.4.6_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.6_x86_64.apk.sig) |
 
 
 ---
@@ -297,29 +291,29 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/KNG7-P/Se7en-Pro)
 
-#### 🟢 Stable – [<code><small>v1.0.8</small></code>](https://github.com/KNG7-P/Se7en-Pro/releases/tag/v1.0.8)
+#### 🟢 Stable – [<code><small>v1.0.9</small></code>](https://github.com/KNG7-P/Se7en-Pro/releases/tag/v1.0.9)
 
 | File | Size | Download |
 |------|------|----------|
 | `SHA256SUMS.txt` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/SHA256SUMS.txt) |
-| `Se7enPro_v1.0.8_Portable_x64.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x64.zip.001) |
-| `Se7enPro_v1.0.8_Portable_x64.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x64.zip.002) |
-| `Se7enPro_v1.0.8_Portable_x64.zip (part 3 of 3)` | 63.1 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x64.zip.003) |
-| `Se7enPro_v1.0.8_Portable_x64_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x64_without_dotnet.zip.001) |
-| `Se7enPro_v1.0.8_Portable_x64_without_dotnet.zip (part 2 of 2)` | 75.1 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x64_without_dotnet.zip.002) |
-| `Se7enPro_v1.0.8_Portable_x86.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x86.zip.001) |
-| `Se7enPro_v1.0.8_Portable_x86.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x86.zip.002) |
-| `Se7enPro_v1.0.8_Portable_x86.zip (part 3 of 3)` | 54.9 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x86.zip.003) |
-| `Se7enPro_v1.0.8_Portable_x86_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x86_without_dotnet.zip.001) |
-| `Se7enPro_v1.0.8_Portable_x86_without_dotnet.zip (part 2 of 2)` | 74.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Portable_x86_without_dotnet.zip.002) |
-| `Se7enPro_v1.0.8_Setup_x64.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x64.exe.001) |
-| `Se7enPro_v1.0.8_Setup_x64.exe (part 2 of 2)` | 66.8 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x64.exe.002) |
-| `Se7enPro_v1.0.8_Setup_x64_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x64_without_dotnet.exe.001) |
-| `Se7enPro_v1.0.8_Setup_x64_without_dotnet.exe (part 2 of 2)` | 15.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x64_without_dotnet.exe.002) |
-| `Se7enPro_v1.0.8_Setup_x86.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x86.exe.001) |
-| `Se7enPro_v1.0.8_Setup_x86.exe (part 2 of 2)` | 67.3 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x86.exe.002) |
-| `Se7enPro_v1.0.8_Setup_x86_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x86_without_dotnet.exe.001) |
-| `Se7enPro_v1.0.8_Setup_x86_without_dotnet.exe (part 2 of 2)` | 22.2 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.8_Setup_x86_without_dotnet.exe.002) |
+| `Se7enPro_v1.0.9_Portable_x64.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.001) |
+| `Se7enPro_v1.0.9_Portable_x64.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.002) |
+| `Se7enPro_v1.0.9_Portable_x64.zip (part 3 of 3)` | 67.6 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.003) |
+| `Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip.001) |
+| `Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip (part 2 of 2)` | 73.4 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip.002) |
+| `Se7enPro_v1.0.9_Portable_x86.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.001) |
+| `Se7enPro_v1.0.9_Portable_x86.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.002) |
+| `Se7enPro_v1.0.9_Portable_x86.zip (part 3 of 3)` | 60.0 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.003) |
+| `Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip.001) |
+| `Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip (part 2 of 2)` | 73.3 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip.002) |
+| `Se7enPro_v1.0.9_Setup_x64.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64.exe.001) |
+| `Se7enPro_v1.0.9_Setup_x64.exe (part 2 of 2)` | 69.6 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64.exe.002) |
+| `Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe.001) |
+| `Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe (part 2 of 2)` | 14.2 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe.002) |
+| `Se7enPro_v1.0.9_Setup_x86.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86.exe.001) |
+| `Se7enPro_v1.0.9_Setup_x86.exe (part 2 of 2)` | 70.5 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86.exe.002) |
+| `Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe.001) |
+| `Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe (part 2 of 2)` | 21.1 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe.002) |
 
 
 ---
@@ -448,12 +442,12 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/mirarr-app/network-checker)
 
-#### 🟢 Stable – [<code><small>1.7.3</small></code>](https://github.com/mirarr-app/network-checker/releases/tag/1.7.3)
+#### 🟢 Stable – [<code><small>1.7.4</small></code>](https://github.com/mirarr-app/network-checker/releases/tag/1.7.4)
 
 | File | Size | Download |
 |------|------|----------|
 | `app-arm64-v8a-release.apk` | 31.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/mirarr-app/network-checker/stable/app-arm64-v8a-release.apk) |
-| `rdnbenet-windows.zip` | 22.1 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/mirarr-app/network-checker/stable/rdnbenet-windows.zip) |
+| `rdnbenet-windows.zip` | 22.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/mirarr-app/network-checker/stable/rdnbenet-windows.zip) |
 
 
 ---
