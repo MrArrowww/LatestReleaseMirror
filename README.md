@@ -291,29 +291,30 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/KNG7-P/Se7en-Pro)
 
-#### 🟢 Stable – [<code><small>v1.0.9</small></code>](https://github.com/KNG7-P/Se7en-Pro/releases/tag/v1.0.9)
+#### 🟢 Stable – [<code><small>v1.1.0</small></code>](https://github.com/KNG7-P/Se7en-Pro/releases/tag/v1.1.0)
 
 | File | Size | Download |
 |------|------|----------|
+| `Portable-DLL-SHA256.txt` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Portable-DLL-SHA256.txt) |
 | `SHA256SUMS.txt` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/SHA256SUMS.txt) |
-| `Se7enPro_v1.0.9_Portable_x64.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.001) |
-| `Se7enPro_v1.0.9_Portable_x64.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.002) |
-| `Se7enPro_v1.0.9_Portable_x64.zip (part 3 of 3)` | 67.6 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64.zip.003) |
-| `Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip.001) |
-| `Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip (part 2 of 2)` | 73.4 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x64_without_dotnet.zip.002) |
-| `Se7enPro_v1.0.9_Portable_x86.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.001) |
-| `Se7enPro_v1.0.9_Portable_x86.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.002) |
-| `Se7enPro_v1.0.9_Portable_x86.zip (part 3 of 3)` | 60.0 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86.zip.003) |
-| `Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip.001) |
-| `Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip (part 2 of 2)` | 73.3 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Portable_x86_without_dotnet.zip.002) |
-| `Se7enPro_v1.0.9_Setup_x64.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64.exe.001) |
-| `Se7enPro_v1.0.9_Setup_x64.exe (part 2 of 2)` | 69.6 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64.exe.002) |
-| `Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe.001) |
-| `Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe (part 2 of 2)` | 14.2 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x64_without_dotnet.exe.002) |
-| `Se7enPro_v1.0.9_Setup_x86.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86.exe.001) |
-| `Se7enPro_v1.0.9_Setup_x86.exe (part 2 of 2)` | 70.5 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86.exe.002) |
-| `Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe.001) |
-| `Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe (part 2 of 2)` | 21.1 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.0.9_Setup_x86_without_dotnet.exe.002) |
+| `Se7enPro_v1.1.0_Portable_x64.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x64.zip.001) |
+| `Se7enPro_v1.1.0_Portable_x64.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x64.zip.002) |
+| `Se7enPro_v1.1.0_Portable_x64.zip (part 3 of 3)` | 71.6 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x64.zip.003) |
+| `Se7enPro_v1.1.0_Portable_x64_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x64_without_dotnet.zip.001) |
+| `Se7enPro_v1.1.0_Portable_x64_without_dotnet.zip (part 2 of 2)` | 77.3 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x64_without_dotnet.zip.002) |
+| `Se7enPro_v1.1.0_Portable_x86.zip (part 1 of 3)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x86.zip.001) |
+| `Se7enPro_v1.1.0_Portable_x86.zip (part 2 of 3)` | 90.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x86.zip.002) |
+| `Se7enPro_v1.1.0_Portable_x86.zip (part 3 of 3)` | 63.9 MB | [⬇️ Download (Part 3)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x86.zip.003) |
+| `Se7enPro_v1.1.0_Portable_x86_without_dotnet.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x86_without_dotnet.zip.001) |
+| `Se7enPro_v1.1.0_Portable_x86_without_dotnet.zip (part 2 of 2)` | 77.2 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Portable_x86_without_dotnet.zip.002) |
+| `Se7enPro_v1.1.0_Setup_x64.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x64.exe.001) |
+| `Se7enPro_v1.1.0_Setup_x64.exe (part 2 of 2)` | 71.4 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x64.exe.002) |
+| `Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe.001) |
+| `Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe (part 2 of 2)` | 16.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x64_without_dotnet.exe.002) |
+| `Se7enPro_v1.1.0_Setup_x86.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x86.exe.001) |
+| `Se7enPro_v1.1.0_Setup_x86.exe (part 2 of 2)` | 72.0 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x86.exe.002) |
+| `Se7enPro_v1.1.0_Setup_x86_without_dotnet.exe (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x86_without_dotnet.exe.001) |
+| `Se7enPro_v1.1.0_Setup_x86_without_dotnet.exe (part 2 of 2)` | 22.6 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/KNG7-P/Se7en-Pro/stable/Se7enPro_v1.1.0_Setup_x86_without_dotnet.exe.002) |
 
 
 ---
