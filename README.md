@@ -230,18 +230,18 @@ sha256sum FILE_NAME
 | `v2rayNG_2.3.15_x86_64.apk` | 31.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk) |
 | `v2rayNG_2.3.15_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk.sig) |
 
-#### 🟡 Pre-release – [<code><small>2.4.7</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.7)
+#### 🟡 Pre-release – [<code><small>2.4.8</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.8)
 
 | File | Size | Download |
 |------|------|----------|
-| `v2rayNG_2.4.7-fdroid_arm64-v8a.apk` | 33.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7-fdroid_arm64-v8a.apk) |
-| `v2rayNG_2.4.7-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7-fdroid_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.7-fdroid_x86_64.apk` | 34.3 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7-fdroid_x86_64.apk) |
-| `v2rayNG_2.4.7-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7-fdroid_x86_64.apk.sig) |
-| `v2rayNG_2.4.7_arm64-v8a.apk` | 33.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7_arm64-v8a.apk) |
-| `v2rayNG_2.4.7_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.7_x86_64.apk` | 34.3 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7_x86_64.apk) |
-| `v2rayNG_2.4.7_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.7_x86_64.apk.sig) |
+| `v2rayNG_2.4.8-fdroid_arm64-v8a.apk` | 33.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8-fdroid_arm64-v8a.apk) |
+| `v2rayNG_2.4.8-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8-fdroid_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.8-fdroid_x86_64.apk` | 34.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8-fdroid_x86_64.apk) |
+| `v2rayNG_2.4.8-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8-fdroid_x86_64.apk.sig) |
+| `v2rayNG_2.4.8_arm64-v8a.apk` | 33.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8_arm64-v8a.apk) |
+| `v2rayNG_2.4.8_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.8_x86_64.apk` | 34.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8_x86_64.apk) |
+| `v2rayNG_2.4.8_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.8_x86_64.apk.sig) |
 
 
 ---
@@ -324,11 +324,11 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/MHSanaei/3x-ui)
 
-#### 🟢 Stable – [<code><small>v3.12.0</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/v3.12.0)
+#### 🟢 Stable – [<code><small>v3.13.0</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/v3.13.0)
 
 | File | Size | Download |
 |------|------|----------|
-| `x-ui-windows-amd64.zip` | 91.8 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip) |
+| `x-ui-windows-amd64.zip` | 63.3 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip) |
 | `x-ui-windows-amd64.zip.sha256` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/MHSanaei/3x-ui/stable/x-ui-windows-amd64.zip.sha256) |
 
 #### 🟡 Pre-release – [<code><small>dev-latest</small></code>](https://github.com/MHSanaei/3x-ui/releases/tag/dev-latest)
