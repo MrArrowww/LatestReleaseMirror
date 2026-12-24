@@ -491,12 +491,12 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/saeedmasoudie/pywarp)
 
-#### 🟢 Stable – [<code><small>v2.0.3</small></code>](https://github.com/saeedmasoudie/pywarp/releases/tag/v2.0.3)
+#### 🟢 Stable – [<code><small>v2.0.4</small></code>](https://github.com/saeedmasoudie/pywarp/releases/tag/v2.0.4)
 
 | File | Size | Download |
 |------|------|----------|
-| `pywarp-windows-x64-v2.0.3.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.3.zip.001) |
-| `pywarp-windows-x64-v2.0.3.zip (part 2 of 2)` | 79.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.3.zip.002) |
+| `pywarp-windows-x64-v2.0.4.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.4.zip.001) |
+| `pywarp-windows-x64-v2.0.4.zip (part 2 of 2)` | 79.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.4.zip.002) |
 
 
 ---
