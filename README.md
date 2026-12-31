@@ -230,18 +230,18 @@ sha256sum FILE_NAME
 | `v2rayNG_2.3.15_x86_64.apk` | 31.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk) |
 | `v2rayNG_2.3.15_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/stable/v2rayNG_2.3.15_x86_64.apk.sig) |
 
-#### 🟡 Pre-release – [<code><small>2.4.9</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.9)
+#### 🟡 Pre-release – [<code><small>2.4.10</small></code>](https://github.com/2dust/v2rayNG/releases/tag/2.4.10)
 
 | File | Size | Download |
 |------|------|----------|
-| `v2rayNG_2.4.9-fdroid_arm64-v8a.apk` | 33.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9-fdroid_arm64-v8a.apk) |
-| `v2rayNG_2.4.9-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9-fdroid_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.9-fdroid_x86_64.apk` | 34.8 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9-fdroid_x86_64.apk) |
-| `v2rayNG_2.4.9-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9-fdroid_x86_64.apk.sig) |
-| `v2rayNG_2.4.9_arm64-v8a.apk` | 33.7 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9_arm64-v8a.apk) |
-| `v2rayNG_2.4.9_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9_arm64-v8a.apk.sig) |
-| `v2rayNG_2.4.9_x86_64.apk` | 34.8 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9_x86_64.apk) |
-| `v2rayNG_2.4.9_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.9_x86_64.apk.sig) |
+| `v2rayNG_2.4.10-fdroid_arm64-v8a.apk` | 34.1 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10-fdroid_arm64-v8a.apk) |
+| `v2rayNG_2.4.10-fdroid_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10-fdroid_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.10-fdroid_x86_64.apk` | 35.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10-fdroid_x86_64.apk) |
+| `v2rayNG_2.4.10-fdroid_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10-fdroid_x86_64.apk.sig) |
+| `v2rayNG_2.4.10_arm64-v8a.apk` | 34.1 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10_arm64-v8a.apk) |
+| `v2rayNG_2.4.10_arm64-v8a.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10_arm64-v8a.apk.sig) |
+| `v2rayNG_2.4.10_x86_64.apk` | 35.2 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10_x86_64.apk) |
+| `v2rayNG_2.4.10_x86_64.apk.sig` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/2dust/v2rayNG/prerelease/v2rayNG_2.4.10_x86_64.apk.sig) |
 
 
 ---
@@ -491,12 +491,12 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/saeedmasoudie/pywarp)
 
-#### 🟢 Stable – [<code><small>v2.0.4</small></code>](https://github.com/saeedmasoudie/pywarp/releases/tag/v2.0.4)
+#### 🟢 Stable – [<code><small>v2.0.5</small></code>](https://github.com/saeedmasoudie/pywarp/releases/tag/v2.0.5)
 
 | File | Size | Download |
 |------|------|----------|
-| `pywarp-windows-x64-v2.0.4.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.4.zip.001) |
-| `pywarp-windows-x64-v2.0.4.zip (part 2 of 2)` | 79.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.4.zip.002) |
+| `pywarp-windows-x64-v2.0.5.zip (part 1 of 2)` | 90.0 MB | [⬇️ Download (Part 1)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.5.zip.001) |
+| `pywarp-windows-x64-v2.0.5.zip (part 2 of 2)` | 79.7 MB | [⬇️ Download (Part 2)](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/saeedmasoudie/pywarp/stable/pywarp-windows-x64-v2.0.5.zip.002) |
 
 
 ---
