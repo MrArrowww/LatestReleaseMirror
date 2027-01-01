@@ -275,11 +275,11 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/GFW-knocker/Xray-core)
 
-#### 🟢 Stable – [<code><small>v1.26.12-mahsa-r1</small></code>](https://github.com/GFW-knocker/Xray-core/releases/tag/v1.26.12-mahsa-r1)
+#### 🟢 Stable – [<code><small>v1.26.12-mahsa-r2</small></code>](https://github.com/GFW-knocker/Xray-core/releases/tag/v1.26.12-mahsa-r2)
 
 | File | Size | Download |
 |------|------|----------|
-| `Xray-windows-64.zip` | 18.4 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/Xray-core/stable/Xray-windows-64.zip) |
+| `Xray-windows-64.zip` | 18.6 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/Xray-core/stable/Xray-windows-64.zip) |
 | `Xray-windows-64.zip.dgst` | 0 KB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/GFW-knocker/Xray-core/stable/Xray-windows-64.zip.dgst) |
 
 
@@ -522,11 +522,11 @@ sha256sum FILE_NAME
 
 🔗 [source](https://github.com/throneproj/Throne)
 
-#### 🟢 Stable – [<code><small>1.5.0</small></code>](https://github.com/throneproj/Throne/releases/tag/1.5.0)
+#### 🟢 Stable – [<code><small>1.5.1</small></code>](https://github.com/throneproj/Throne/releases/tag/1.5.1)
 
 | File | Size | Download |
 |------|------|----------|
-| `Throne-1.5.0-windows64.zip` | 53.9 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/throneproj/Throne/stable/Throne-1.5.0-windows64.zip) |
+| `Throne-1.5.1-windows64.zip` | 54.0 MB | [⬇️ Download](https://raw.githubusercontent.com/MrArrowww/LatestReleaseMirror/main/releases/throneproj/Throne/stable/Throne-1.5.1-windows64.zip) |
 
 #### 🟡 Pre-release – [<code><small>1.4.0-beta.6</small></code>](https://github.com/throneproj/Throne/releases/tag/1.4.0-beta.6)
 
